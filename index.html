@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional CV of Hassan Atia Wahba Ali - Backend Developer specializing in .NET, ASP.NET Core, SQL Server, Microservices, and Clean Architecture.">
+    <meta name="author" content="Hassan Atia Wahba Ali">
+    <title>Hassan Atia | Backend Developer Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Action Controls (Hidden in Print) -->
+    <div class="controls-bar" id="controlsBar">
+        <button id="themeToggle" class="control-btn" title="Toggle Theme" aria-label="Toggle light and dark theme">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+        <button id="printBtn" class="control-btn accent" title="Export to PDF / Print" aria-label="Print CV to PDF">
+            <i class="fa-solid fa-file-pdf"></i>
+            <span>Export PDF</span>
+        </button>
+    </div>
+
+    <!-- Main CV Wrapper -->
+    <main class="cv-container" id="cvContainer">
+        <!-- HEADER SECTION -->
+        <header class="cv-header">
+            <div class="header-main">
+                <h1 class="name" id="cvName">Hassan Atia Wahba Ali</h1>
+                <h2 class="title" id="cvTitle">Backend Developer | .NET Specialist</h2>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-item" onclick="copyText('hatia1248@gmail.com', this)">
+                    <i class="fa-solid fa-envelope contact-icon"></i>
+                    <span class="contact-text">hatia1248@gmail.com</span>
+                    <span class="tooltip">Click to copy</span>
+                </div>
+                <div class="contact-item" onclick="copyText('+201020251683', this)">
+                    <i class="fa-solid fa-phone contact-icon"></i>
+                    <span class="contact-text">+20 1020251683</span>
+                    <span class="tooltip">Click to copy</span>
+                </div>
+                <a href="https://github.com/hassanatia10555" target="_blank" class="contact-item link-item">
+                    <i class="fa-brands fa-github contact-icon"></i>
+                    <span class="contact-text">github.com/hassanatia10555</span>
+                </a>
+                <a href="https://linkedin.com/in/hassan-3tia" target="_blank" class="contact-item link-item">
+                    <i class="fa-brands fa-linkedin contact-icon"></i>
+                    <span class="contact-text">linkedin.com/in/hassan-3tia</span>
+                </a>
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot contact-icon"></i>
+                    <span class="contact-text">Sherbin, Dakahlia, Egypt</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- TWO COLUMN LAYOUT -->
+        <div class="cv-grid">
+            
+            <!-- LEFT COLUMN (Sidebar info) -->
+            <aside class="cv-sidebar">
+                
+                <!-- SUMMARY (Top of Sidebar for Compactness) -->
+                <section class="cv-section summary-section">
+                    <h3 class="section-title"><i class="fa-solid fa-user"></i> Summary</h3>
+                    <p class="summary-text">
+                        Computer Science student with hands-on experience in backend development using ASP.NET Core, EF Core, SQL Server, and Clean Architecture. Skilled in building scalable RESTful APIs, microservices, and real-time systems. Passionate about system design, query optimization, and problem-solving.
+                    </p>
+                </section>
+
+                <!-- EDUCATION -->
+                <section class="cv-section">
+                    <h3 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                    <div class="education-item">
+                        <h4 class="edu-degree">Bachelor of Computer Science</h4>
+                        <div class="edu-meta">Mansoura University</div>
+                        <div class="edu-faculty">Faculty of Computers & Information Science</div>
+                        <div class="edu-gpa">GPA: <strong>3.4 / 4.0</strong></div>
+                        <div class="edu-date">Expected Graduation: 2026</div>
+                    </div>
+                </section>
+
+                <!-- SKILLS -->
+                <section class="cv-section">
+                    <h3 class="section-title"><i class="fa-solid fa-code"></i> Technical Skills</h3>
+                    
+                    <div class="skills-wrapper">
+                        <div class="skill-category">
+                            <h4 class="category-name">Languages & Frameworks</h4>
+                            <div class="badge-container">
+                                <span class="skill-badge">C#</span>
+                                <span class="skill-badge">ASP.NET Core Web API</span>
+                                <span class="skill-badge">ASP.NET Core MVC</span>
+                                <span class="skill-badge">LINQ</span>
+                                <span class="skill-badge">gRPC</span>
+                                <span class="skill-badge">SignalR</span>
+                                <span class="skill-badge">AutoMapper</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h4 class="category-name">Databases & Cache</h4>
+                            <div class="badge-container">
+                                <span class="skill-badge">SQL Server</span>
+                                <span class="skill-badge">EF Core</span>
+                                <span class="skill-badge">Redis</span>
+                                <span class="skill-badge">Stored Procedures</span>
+                                <span class="skill-badge">Query Optimization</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h4 class="category-name">Architecture & Design</h4>
+                            <div class="badge-container">
+                                <span class="skill-badge">Clean Architecture</span>
+                                <span class="skill-badge">SOLID Principles</span>
+                                <span class="skill-badge">Design Patterns</span>
+                                <span class="skill-badge">Microservices</span>
+                                <span class="skill-badge">Repository & Unit of Work</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h4 class="category-name">DevOps & Tools</h4>
+                            <div class="badge-container">
+                                <span class="skill-badge">Docker</span>
+                                <span class="skill-badge">RabbitMQ</span>
+                                <span class="skill-badge">Linux</span>
+                                <span class="skill-badge">Git & GitHub</span>
+                                <span class="skill-badge">Postman</span>
+                                <span class="skill-badge">Azure Fundamentals</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- LANGUAGES & ACTIVITIES -->
+                <div class="side-row-grid">
+                    <section class="cv-section compact">
+                        <h3 class="section-title"><i class="fa-solid fa-language"></i> Languages</h3>
+                        <div class="language-item">
+                            <span class="lang-name">Arabic:</span> <span class="lang-level">Native</span>
+                        </div>
+                        <div class="language-item">
+                            <span class="lang-name">English:</span> <span class="lang-level">B2 (Professional)</span>
+                        </div>
+                    </section>
+                    
+                    <section class="cv-section compact">
+                        <h3 class="section-title"><i class="fa-solid fa-star"></i> Strengths</h3>
+                        <ul class="strengths-list">
+                            <li>Fast Learner</li>
+                            <li>Problem Solver</li>
+                            <li>Conceptual Thinker</li>
+                        </ul>
+                    </section>
+                </div>
+            </aside>
+
+            <!-- RIGHT COLUMN (Main chronological info) -->
+            <div class="cv-main-content">
+                
+                <!-- EXPERIENCE -->
+                <section class="cv-section">
+                    <h3 class="section-title"><i class="fa-solid fa-briefcase"></i> Experience & Key Projects</h3>
+                    
+                    <div class="timeline">
+                        
+                        <!-- RECOMIND (Graduation Project / Backend Developer) -->
+                        <div class="timeline-item">
+                            <div class="timeline-header">
+                                <div class="item-title-group">
+                                    <h4 class="item-title">Backend Developer (Graduation Project)</h4>
+                                    <span class="item-subtitle">RecoMind – AI-Powered Business Platform</span>
+                                </div>
+                                <span class="timeline-date">Team Size: 10</span>
+                            </div>
+                            <p class="timeline-desc">
+                                RecoMind is a scalable microservices-based platform designed to analyze business data, automate complex workflows, and generate AI-powered insights for decision-making.
+                            </p>
+                            <ul class="bullet-list">
+                                <li>Architected backend services using <strong>ASP.NET Core</strong> adhering to <strong>Clean Architecture</strong> principles.</li>
+                                <li>Designed and implemented <strong>REST APIs</strong> and high-performance <strong>gRPC</strong> communication protocols between microservices.</li>
+                                <li>Engineered an event-driven system for notifications using <strong>RabbitMQ</strong>.</li>
+                                <li>Implemented secure <strong>JWT</strong> authentication and authorization workflows.</li>
+                                <li>Integrated <strong>SignalR</strong> for real-time client-server updates and notifications.</li>
+                                <li>Collaborated on integrations with chatbot and AI-driven predictive microservices.</li>
+                            </ul>
+                            <div class="tech-tag-container">
+                                <span class="tech-tag">ASP.NET Core</span>
+                                <span class="tech-tag">SQL Server</span>
+                                <span class="tech-tag">EF Core</span>
+                                <span class="tech-tag">RabbitMQ</span>
+                                <span class="tech-tag">gRPC</span>
+                                <span class="tech-tag">SignalR</span>
+                                <span class="tech-tag">Redis</span>
+                                <span class="tech-tag">Docker</span>
+                            </div>
+                        </div>
+
+                        <!-- ITI SUMMER TRAINING -->
+                        <div class="timeline-item">
+                            <div class="timeline-header">
+                                <div class="item-title-group">
+                                    <h4 class="item-title">Full Stack .NET Developer (Internship)</h4>
+                                    <span class="item-subtitle">ITI Summer Training</span>
+                                </div>
+                                <span class="timeline-date">3 Months</span>
+                            </div>
+                            <p class="timeline-desc">
+                                Collaborated in an agile team to build "El7aq", a multi-role ride-sharing platform supporting passengers, drivers, support staff, and administrators.
+                            </p>
+                            <ul class="bullet-list">
+                                <li>Developed clean web endpoints and MVC controllers using <strong>ASP.NET Core MVC</strong> and <strong>EF Core</strong>.</li>
+                                <li>Applied <strong>Repository Pattern</strong> and <strong>Unit of Work</strong> to decoupled database logic.</li>
+                                <li>Configured secure membership authentication and role-based permissions using <strong>ASP.NET Identity</strong>.</li>
+                                <li>Designed SQL Server schemas, relational constraints, and handled migrations.</li>
+                                <li>Integrated <strong>PayPal payment gateway</strong> and structured transactional business logic.</li>
+                                <li>Packaged and containerized components for streamlined local development using <strong>Docker</strong>.</li>
+                            </ul>
+                            <div class="tech-tag-container">
+                                <span class="tech-tag">ASP.NET Core MVC</span>
+                                <span class="tech-tag">SQL Server</span>
+                                <span class="tech-tag">EF Core</span>
+                                <span class="tech-tag">ASP.NET Identity</span>
+                                <span class="tech-tag">PayPal API</span>
+                                <span class="tech-tag">Docker</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- PERSONAL PROJECTS -->
+                <section class="cv-section">
+                    <h3 class="section-title"><i class="fa-solid fa-folder-open"></i> Projects</h3>
+                    
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h4 class="project-name">Subscription Management System</h4>
+                            <span class="project-type">Backend API Service</span>
+                        </div>
+                        <p class="project-desc">
+                            A production-ready Web API managing commercial subscriptions, plans, payments, and secure customer portal operations.
+                        </p>
+                        <ul class="bullet-list compact-list">
+                            <li>Implemented subscription lifecycle logic (creation, upgrade, suspension, and expiration alerts).</li>
+                            <li>Designed robust authentication and claim-based authorization guards using <strong>JWT Token</strong>.</li>
+                            <li>Created structured data seeds for tiered subscription plans and automated payment transaction tracking.</li>
+                            <li>Designed under RESTful standards with Swagger documentation and Clean Architecture principles.</li>
+                        </ul>
+                        <div class="tech-tag-container">
+                            <span class="tech-tag">ASP.NET Core Web API</span>
+                            <span class="tech-tag">EF Core</span>
+                            <span class="tech-tag">SQL Server</span>
+                            <span class="tech-tag">JWT</span>
+                            <span class="tech-tag">Swagger</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- LEADERSHIP & ACTIVITIES -->
+                <section class="cv-section">
+                    <h3 class="section-title"><i class="fa-solid fa-users-gear"></i> Leadership & Activities</h3>
+                    <div class="activity-item">
+                        <div class="activity-header">
+                            <h4 class="activity-title">Microsoft Student Club Member</h4>
+                            <span class="activity-institution">Mansoura University</span>
+                        </div>
+                        <p class="activity-desc">
+                            Active in organizing technical events, speaking/participating in backend workshops, and collaborating on competitive coding and emerging Microsoft technology panels.
+                        </p>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+        <!-- Custom Notification Alert (for Copy action) -->
+        <div id="toast" class="toast-notification">Copied to clipboard!</div>
+    </main>
+
+    <!-- PDF Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <!-- JS Script -->
+    <script src="script.js"></script>
+</body>
+</html>
